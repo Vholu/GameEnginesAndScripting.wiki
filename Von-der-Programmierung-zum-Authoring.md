@@ -24,4 +24,15 @@ Viele Unternehmen schreiben ihre Engines weiterhin selbst, in C++ oder C#. Was e
 
 Wenn ein zentrales Feature fehlt, schreibt man sich seine Engines meist selbst. Ein Beispiel war "Alone in the Dark", in der das Feuer und seine Lichtquelle ein solches Feature war.
 
-Die 3D Engines Database listet fast 400 kostenlose Engines & Frameworks auf. Es gibt bedingt kostenlose Engines, wie UDK oder Game Maker. Aßerdem kommt diese Velfalt auch dadurch Zustande, dass die meisten Engines eine spezielle Aufgabe haben (z.B. Grafik- oder Rendering-Engines). 
+Die 3D Engines Database listet fast 400 kostenlose Engines & Frameworks auf. Es gibt bedingt kostenlose Engines, wie UDK oder Game Maker. Aßerdem kommt diese Velfalt auch dadurch Zustande, dass die meisten Engines eine spezielle Aufgabe haben (z.B. Grafik- oder Rendering-Engines).
+
+Die Engine selbst ist eine Art Laufzeitumgebung. Engines werden immer performanter, können immer mehr, müssen dementsprechend jedoch auch immer komplexer programmiert werden. Eigentlich wurden Engines dazu entwickelt, den Game Developern die Programmierarbeit abzunehmen. Jetzt werden die Engines aber immer aufwendiger, also müssen Game Developer immer besser programmieren können, um mit den Engines klarzukommen.
+
+Wesentlich einfacher als klassische Programmierung ist so ein Authoring. Das gibt es auch schon wesentlich länger, die hießen damals nur Game Creation Systems. Man konfiguriert in einer Schnittstelle wie viele Sprites und Objekte man haben will, wie man sie auf dem Bildschirm platziert, etc. Sie waren ein großer Konfigurator. 
+
+Jetzt haben wir eine divergente Entwicklung gesehen. Auf der einen Seite haben wir gamespezifische Game Creation Systems, auf der anderen Seite generelle GCS. In dem Moment, wo sie generalistisch sein sollen, muss man ihnen neue Verhaltensweisen beibringen. Dafür braucht man Skriptsprachen.
+
+Was bedeutet das für uns?
+
+Artikel von Volker Schamel "Von der Programmierung zum Authoring".
+
